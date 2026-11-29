@@ -31,6 +31,10 @@ graph LR
 
 > **Dễ nhầm:** **bash** và **[[Text Editor Tool|text editor]]** cũng do Anthropic định nghĩa sẵn, nhưng là [[Client Tools]] (code của bạn thực thi), không phải server tool. Riêng Code execution có sẵn khả năng chạy bash và sửa file **bên trong sandbox của Anthropic**.
 
+## Web Search Tool
+
+Claude tự tạo truy vấn → tìm kiếm → tổng hợp, trả lời kèm citations. Khai báo, lọc domain, cấu trúc response và cách hiển thị UI: xem [[Web Search Tool]].
+
 ## Dùng nhiều server tool trong cùng 1 request
 
 Khai báo song song nhiều server tool trong mảng `tools` (mỗi tool định danh theo tên + phiên bản dạng ngày, ví dụ `web_search_20260209`, `code_execution_20260120`) — Claude tự chọn tool phù hợp theo từng câu hỏi mà không cần thêm logic điều hướng nào ở phía ứng dụng.
