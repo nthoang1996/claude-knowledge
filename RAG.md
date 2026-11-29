@@ -36,7 +36,7 @@ Answer the user's question about the financial document.
 ## Cách hoạt động
 
 1. **[[Chunking]]** *(tiền xử lý — preprocessing)* — chia tài liệu lớn thành các đoạn nhỏ (**chunk**) theo cấu trúc hoặc kích thước phù hợp để lập chỉ mục và tìm kiếm.
-2. **Retrieval** *(khi có câu hỏi)* — tìm các chunk **liên quan nhất** (vd. hỏi *"What risks does this company face?"* → lấy các chunk thuộc mục *Risk Factors*).
+2. **[[Retrieval]]** *(khi có câu hỏi)* — tìm các chunk **liên quan nhất** (vd. hỏi *"What risks does this company face?"* → lấy các chunk thuộc mục *Risk Factors*).
 3. **Generation** *(khi có câu hỏi)* — chỉ đưa các chunk đó vào prompt để mô hình sinh câu trả lời.
 
 ```mermaid
@@ -70,7 +70,7 @@ graph LR
 ## Thách thức
 
 - **Phải tiền xử lý** — không dùng ngay tài liệu thô: cần chia chunk, có thể làm sạch, gắn **metadata**. Tài liệu cập nhật thì phải xử lý lại các đoạn thay đổi.
-- **Cần cơ chế tìm kiếm** — chỉ mục/thuật toán để xếp hạng chunk: **keyword search**, **semantic (vector) search**, hoặc **hybrid**. Truy xuất sai đoạn thì câu trả lời kém chính xác.
+- **Cần cơ chế tìm kiếm** — chỉ mục/thuật toán để xếp hạng chunk: **keyword search**, **semantic (vector) search**, hoặc **hybrid** (xem [[Retrieval]]). Truy xuất sai đoạn thì câu trả lời kém chính xác.
 - **Chunk có thể thiếu ngữ cảnh** — mất tiêu đề mục, định nghĩa thuật ngữ/biến ở đoạn trước, bảng hay chú thích liên quan → mô hình hiểu sai hoặc không đủ dữ liệu để kết luận.
 - **Nhiều cách chia chunk** — không có công thức chung, xem [[Chunking]].
 
@@ -102,7 +102,8 @@ Trong hệ thống tool/agent, RAG có thể đóng vai **công cụ tra cứu t
 ## Liên kết
 
 - Chi tiết các cách chia chunk: [[Chunking]]
+- Tìm và chọn chunk liên quan: [[Retrieval]]
 - Bù đắp hạn chế context window, knowledge cutoff, hallucination: [[Generative AI và LLM]]
 - Ứng dụng khi xây agent: [[AI Agent]]
 - Cùng nguyên lý "chỉ nạp khi cần": [[Context Management#1. Just-in-time context (design pattern)|Just-in-time context]]
-- Embeddings cho tìm kiếm ngữ nghĩa: [[Vòng đời Request (Request Lifecycle)]]
+- Embeddings cho tìm kiếm ngữ nghĩa: [[Semantic Search]]

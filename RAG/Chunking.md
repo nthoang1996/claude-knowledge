@@ -67,3 +67,4 @@ Không có chiến lược **tốt nhất cho mọi trường hợp** — tùy *
 ## Liên kết
 
 - Thuộc: [[RAG]]
+- Bước tiếp theo: [[Retrieval]]

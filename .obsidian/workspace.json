@@ -11,10 +11,14 @@
             "id": "f6a4c5728696f2c3",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "type": "markdown",
+              "state": {
+                "file": "RAG/Retrieval/Semantic Search/VoyageAI.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "VoyageAI"
             }
           }
         ]
@@ -215,24 +219,29 @@
   },
   "active": "f6a4c5728696f2c3",
   "lastOpenFiles": [
+    "RAG/Retrieval/Semantic Search.md.tmp.16856.f195d340cb40",
+    "RAG/Retrieval/Semantic Search/VoyageAI.md.tmp.16856.293d2c7f4b66",
+    "RAG/Retrieval/Semantic Search.md",
+    "RAG/Retrieval/Semantic Search/VoyageAI.md",
+    "RAG/Retrieval/Semantic Search.md.tmp.16856.0d586cc6d36f",
+    "RAG/Retrieval/Semantic Search/Text Embeddings.md.tmp.16856.7d1bfd0abbf1",
+    "RAG/Retrieval/Semantic Search/VoyageAI.md.tmp.16856.91b3b42c2c61",
+    "RAG/Retrieval/Semantic Search/Text Embeddings.md",
+    "RAG/Retrieval/Semantic Search/Text Embeddings.md.tmp.16856.aa242bd76983",
+    "RAG/Retrieval/Semantic Search.md.tmp.16856.58b4b51e584c",
+    "RAG/Retrieval/Semantic Search/Text Embeddings.md.tmp.16856.966f27445563",
+    "RAG/Retrieval/Semantic Search",
+    "Claude Ecosystem/Claude Platform/Vòng đời Request (Request Lifecycle).md",
+    "RAG/Retrieval.md",
+    "RAG.md.tmp.16856.5ebf7dbef9d1",
+    "RAG/Retrieval.md.tmp.16856.ad118dee200d",
     "RAG/Chunking.md",
-    "RAG/Chunking.md.tmp.16856.179106bae65c",
     "RAG/Chunking/Sentence-Based Chunking.md",
-    "RAG/Chunking/Semantic-Based Chunking.md.tmp.16856.f29f40a7340c",
-    "RAG/Chunking.md.tmp.16856.0c818b22b1b3",
-    "RAG/Chunking/Size-Based Chunking.md.tmp.16856.3e7f0ce2b1e4",
     "RAG/Chunking/Semantic-Based Chunking.md",
-    "RAG/Chunking/Structure-Based Chunking.md.tmp.16856.411bf2d24703",
-    "RAG/Chunking.md.tmp.16856.928eb53b1b02",
-    "RAG/Chunking.md.tmp.16856.5eee51575ce9",
-    "RAG/Chunking/Semantic-Based Chunking.md.tmp.16856.c6166e89cf55",
     "RAG/Chunking/Structure-Based Chunking.md",
-    "RAG/Chunking/Structure-Based Chunking.md.tmp.16856.ab747e520c78",
     "RAG/Chunking/Size-Based Chunking.md",
-    "RAG/Chunking.md.tmp.16856.0650ef916a2a",
     "Chuyển dịch tư duy Chat sang Cowork.md",
     "RAG.md",
-    "Claude Ecosystem/Claude Platform/Vòng đời Request (Request Lifecycle).md",
     "Claude Ecosystem/Claude Platform/Web Search Tool.md",
     "Claude Ecosystem/Claude Platform/Built-in Tools (Server Tools).md",
     "Claude Ecosystem/Claude Platform/Text Editor Tool.md",
@@ -246,10 +255,6 @@
     "Sử dụng Claude hiệu quả/Prompt Engineering/Few-shot Prompting (Cung cấp ví dụ mẫu).md",
     "Sử dụng Claude hiệu quả/Prompt Engineering/Thẻ XML (XML Tags).md",
     "Claude Ecosystem/Claude Cowork/Viết Prompt An toàn (Tránh Hiểu Lầm).md",
-    "Sử dụng Claude hiệu quả/Prompt Engineering.md",
-    "Claude Ecosystem/Claude Platform/Prompt Evaluation cho thực đơn vận động viên.md",
-    "Claude Ecosystem/Claude Platform/Prompt Evaluation (Đánh giá câu lệnh).md",
-    "Claude Ecosystem/Claude Platform/Stateless API & Hội thoại nhiều lượt.md",
     "Untitled.canvas",
     "Untitled 1.canvas"
   ]
