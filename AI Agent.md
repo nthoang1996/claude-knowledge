@@ -46,3 +46,4 @@ graph LR
 ## Liên kết
 
 - Ví dụ thực tế: [[Claude Code]]
+- Tra cứu tài liệu lớn cho agent: [[RAG]]

@@ -121,6 +121,7 @@ graph LR
 ## Liên kết
 
 - Thuộc nhóm: [[Claude Platform]]
+- Truy xuất đúng đoạn tài liệu thay vì nạp tất cả: [[RAG]]
 - Gốc rễ vấn đề (API stateless, phải gửi lại history): [[Stateless API & Hội thoại nhiều lượt]]
 - Suy luận nội bộ cũng chiếm ngữ cảnh: [[Extended Thinking]]
 - Cơ chế lặp gọi tool nhiều lượt liên quan trực tiếp đến việc quản lý ngữ cảnh: [[Vòng lặp Agent]], [[Tool Use (Function Calling)]]

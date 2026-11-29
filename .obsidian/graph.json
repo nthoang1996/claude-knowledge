@@ -1,9 +1,9 @@
 {
   "collapse-filter": false,
-  "search": "",
+  "search": "-path:/^CLAUDE[.]md$/",
   "showTags": false,
   "showAttachments": false,
-  "hideUnresolved": false,
+  "hideUnresolved": true,
   "showOrphans": true,
   "collapse-color-groups": false,
   "colorGroups": [
@@ -11,62 +11,69 @@
       "query": "path:\"Claude Ecosystem.md\" OR path:\"Sử dụng Claude hiệu quả.md\"",
       "color": {
         "a": 1,
-        "rgb": 15277667
+        "rgb": 15022389
       }
     },
     {
-      "query": "path:\"Claude Ecosystem/Bộ tiện ích tích hợp.md\" OR path:\"Claude Ecosystem/Công cụ tìm kiếm & nghiên cứu.md\" OR path:\"Claude Ecosystem/Nền tảng cốt lõi.md\" OR path:\"Claude Ecosystem/Claude Platform.md\" OR path:\"Claude Ecosystem/Claude Cowork.md\" OR path:\"Sử dụng Claude hiệu quả/Bắt đầu với Claude.md\" OR path:\"Sử dụng Claude hiệu quả/Ứng dụng thực tế.md\" OR path:\"Sử dụng Claude hiệu quả/Tinh chỉnh kết quả.md\"",
+      "query": "path:\"Generative AI và LLM.md\" OR path:\"AI Agent.md\" OR path:\"RAG.md\" OR path:\"RAG/\"",
       "color": {
         "a": 1,
-        "rgb": 10233776
+        "rgb": 16299051
       }
     },
     {
-      "query": "path:\"Claude Ecosystem/Nền tảng cốt lõi/\"",
+      "query": "path:\"Claude Ecosystem/Nền tảng cốt lõi\"",
       "color": {
         "a": 1,
-        "rgb": 4886745
+        "rgb": 2001125
       }
     },
     {
-      "query": "path:\"Claude Ecosystem/Công cụ tìm kiếm & nghiên cứu/\"",
+      "query": "path:\"Claude Ecosystem/Công cụ tìm kiếm & nghiên cứu\"",
       "color": {
         "a": 1,
-        "rgb": 5875817
+        "rgb": 4431943
       }
     },
     {
-      "query": "path:\"Claude Ecosystem/Bộ tiện ích tích hợp/\"",
+      "query": "path:\"Claude Ecosystem/Bộ tiện ích tích hợp\"",
       "color": {
         "a": 1,
-        "rgb": 14721072
+        "rgb": 16150289
       }
     },
     {
-      "query": "path:\"Claude Ecosystem/Claude Platform/\"",
+      "query": "path:\"Claude Ecosystem/Claude Platform\"",
       "color": {
         "a": 1,
-        "rgb": 38536
+        "rgb": 44225
       }
     },
     {
-      "query": "path:\"Claude Ecosystem/Claude Cowork/\"",
+      "query": "path:\"Claude Ecosystem/Claude Cowork\"",
       "color": {
         "a": 1,
-        "rgb": 4149685
+        "rgb": 9323693
+      }
+    },
+    {
+      "query": "path:\"Sử dụng Claude hiệu quả/\"",
+      "color": {
+        "a": 1,
+        "rgb": 15483002
       }
     }
   ],
   "collapse-display": false,
   "showArrow": true,
-  "textFadeMultiplier": -0.6,
-  "nodeSizeMultiplier": 1.06852682926829,
-  "lineSizeMultiplier": 0.762575609756098,
+  "textFadeMultiplier": -0.5,
+  "nodeSizeMultiplier": 1.15,
+  "lineSizeMultiplier": 0.7,
   "collapse-forces": true,
-  "centerStrength": 0.518713248970312,
-  "repelStrength": 10,
+  "centerStrength": 0.45,
+  "repelStrength": 12,
   "linkStrength": 1,
-  "linkDistance": 250,
-  "scale": 0.9999999999999565,
+  "linkDistance": 180,
+  "scale": 0.5087618855792337,
   "close": true
 }

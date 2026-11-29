@@ -49,7 +49,7 @@ graph LR
 - **Emergent Capabilities**: khi tăng quy mô (dữ liệu, tham số, compute), xuất hiện năng lực mới mà mô hình nhỏ không có và không được lập trình trực tiếp (lập trình, suy luận nhiều bước, dịch ngôn ngữ phức tạp, in-context learning).
 - **Hallucination**: mô hình sinh nội dung nghe hợp lý nhưng sai/bịa — hệ quả của việc dự đoán xác suất chứ không "tra cứu sự thật". Cần kiểm chứng đầu ra quan trọng.
 - **Temperature** (chi tiết: [[Temperature]]): tham số điều khiển độ ngẫu nhiên khi chọn token (thấp = ổn định, cao = sáng tạo).
-- **Knowledge cutoff**: mô hình chỉ biết dữ liệu đến một mốc huấn luyện; muốn thông tin mới cần tool (search, RAG, MCP).
+- **Knowledge cutoff**: mô hình chỉ biết dữ liệu đến một mốc huấn luyện; muốn thông tin mới cần tool (search, [[RAG]], MCP).
 
 ## Điểm mạnh của GenAI
 
@@ -64,7 +64,7 @@ graph LR
 | --- | --- | --- |
 | Knowledge cutoff | Dữ liệu train dừng ở một mốc | Web search, RAG, MCP |
 | Hallucination | Đoán token theo xác suất, nói sai vẫn rất tự tin | Yêu cầu nguồn, kiểm chứng đầu ra quan trọng |
-| Giới hạn context window | Chỉ xử lý tối đa N token/lần; văn bản quá dài dễ "quên" đoạn đầu hoặc kém chính xác | Chia nhỏ, tóm tắt, [[Context Management]] |
+| Giới hạn context window | Chỉ xử lý tối đa N token/lần; văn bản quá dài dễ "quên" đoạn đầu hoặc kém chính xác | Chia nhỏ, tóm tắt, [[RAG]], [[Context Management]] |
 | Suy luận / toán phức tạp | Là thống kê chứ không phải logic chặt chẽ nên yếu ở bài logic nhiều bước, tính toán lớn | [[Extended Thinking]], dùng tool (code, calculator) |
 
 Các điểm yếu này đang được cải thiện nhanh (context dài hơn, suy luận tốt hơn, ít ảo giác hơn) nhưng **chưa biến mất** — đừng mặc định tin tuyệt đối.
@@ -85,5 +85,6 @@ Xem thêm bộ khung [[Bộ khung 4D]] về cách làm việc với AI.
 
 - Áp dụng thực tế với Claude: [[Bắt đầu với Claude]]
 - LLM làm lõi cho agent: [[AI Agent]]
+- Làm việc với tài liệu lớn: [[RAG]]
 - Các tầng model của Claude: [[Model Tiers]]
 - Suy luận sâu hơn: [[Extended Thinking]]
