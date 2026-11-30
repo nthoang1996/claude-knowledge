@@ -49,6 +49,8 @@ graph LR
     P --> A["Mô hình sinh<br/>câu trả lời"]
 ```
 
+Luồng chi tiết từ đầu đến cuối (indexing và query, gồm cả bước embedding): [[RAG Pipeline]].
+
 ## So sánh: nhồi toàn bộ vs. RAG
 
 | Tiêu chí | Nhồi toàn bộ | RAG |
@@ -101,6 +103,7 @@ Trong hệ thống tool/agent, RAG có thể đóng vai **công cụ tra cứu t
 
 ## Liên kết
 
+- Toàn bộ luồng end-to-end: [[RAG Pipeline]]
 - Chi tiết các cách chia chunk: [[Chunking]]
 - Tìm và chọn chunk liên quan: [[Retrieval]]
 - Bù đắp hạn chế context window, knowledge cutoff, hallucination: [[Generative AI và LLM]]

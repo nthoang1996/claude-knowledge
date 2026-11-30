@@ -43,9 +43,13 @@ graph LR
 flowchart TD
     S["Semantic Search"] --> E["Text Embeddings"]
     S --> V["VoyageAI"]
+    S --> D["Vector Database"]
+    S --> CS["Cosine Similarity"]
 ```
 
 - [[Text Embeddings]] — vector biểu diễn ý nghĩa văn bản.
+- [[Vector Database]] — lưu và tìm kiếm nhanh các vector.
+- [[Cosine Similarity]] — độ đo tương đồng dựa trên góc giữa hai vector.
 - [[VoyageAI]] — dịch vụ tạo embedding khi dùng Claude cho RAG.
 
 ## Điểm mạnh và giới hạn
