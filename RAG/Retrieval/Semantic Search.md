@@ -56,9 +56,11 @@ flowchart TD
 
 - **Mạnh:** bắt được **từ đồng nghĩa**, cách diễn đạt khác nhau, ngữ cảnh của câu hỏi — điều khớp từng chữ không làm được.
 - **Kém chính xác hơn** với **giá trị định danh tuyệt đối**: mã lỗi, mã danh mục, tên hàm, tên bảng, số hiệu.
+- **Kém với từ viết tắt / thuật ngữ hiếm** — bị kéo về khái niệm chung chung hơn.
+- **Chunk dài nhiều ý** — ý tổng quát lấn át từ khóa cụ thể.
 - **Kém khi chunk bị mất ngữ cảnh** do cắt (xem [[Chunking]]).
 
-→ Nhiều hệ thống dùng semantic search làm **nền tảng**, hoặc kết hợp thêm **keyword search** / **lọc metadata**.
+→ Nhiều hệ thống dùng semantic search làm **nền tảng**, hoặc kết hợp thêm **keyword search** ([[BM25]]) / **lọc metadata** — xem [[Hybrid Search]].
 
 ## Liên kết
 

@@ -19,9 +19,9 @@ up: "[[RAG]]"
 
 ```mermaid
 flowchart TD
-    R["Retrieval"] --> K["Keyword / Lexical search"]
-    R --> S["Semantic / Vector search"]
-    R --> H["Hybrid search<br/>+ Reranking"]
+    R["Retrieval"] --> K["BM25<br/>(Lexical search)"]
+    R --> S["Semantic Search<br/>(Vector)"]
+    R --> H["Hybrid Search<br/>+ Reranking"]
 ```
 
 | Hướng | Cơ chế | Điểm mạnh | Hạn chế |
@@ -32,10 +32,16 @@ flowchart TD
 
 Chọn hướng nào tùy **mức độ phức tạp** của hệ thống.
 
-Chi tiết: [[Semantic Search]] — cách phổ biến nhất; dùng **text embedding** và độ tương đồng vector.
+Chi tiết:
+
+- [[Semantic Search]] — cách phổ biến nhất; dùng **text embedding** và độ tương đồng vector.
+- [[BM25]] — lexical search: TF, IDF, chuẩn hóa độ dài; mạnh với mã lỗi, ID, tên riêng.
+- [[Hybrid Search]] — chạy song song hai cách, gộp thứ hạng bằng **RRF**, có thể **rerank**.
 
 ## Liên kết
 
 - Thuộc: [[RAG]]
 - Bước trước: [[Chunking]]
 - Tìm kiếm ngữ nghĩa bằng embedding: [[Semantic Search]]
+- Tìm kiếm theo từ khóa: [[BM25]]
+- Kết hợp cả hai: [[Hybrid Search]]
