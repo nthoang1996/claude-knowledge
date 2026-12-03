@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "RAG/Retrieval/Hybrid Search/Multi-Index Retriever.md",
+                "file": "Claude Ecosystem/Claude Platform/Extended Thinking.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Multi-Index Retriever"
+              "title": "Extended Thinking"
             }
           }
         ]
@@ -219,20 +219,21 @@
   },
   "active": "f6a4c5728696f2c3",
   "lastOpenFiles": [
-    "RAG/Retrieval/Hybrid Search.md",
-    "RAG/Retrieval/Hybrid Search/Multi-Index Retriever.md.tmp.8988.b8b1abcfb122",
+    "Claude Ecosystem/Claude Platform/Extended Thinking.md.tmp.5612.2c3770eb5869",
+    "Claude Ecosystem/Claude Platform/Extended Thinking.md.tmp.5612.bb26a27c5c55",
+    "Claude Ecosystem/Claude Platform/Extended Thinking.md.tmp.5612.9f36c95c7ccf",
+    "Claude Ecosystem/Claude Platform/Extended Thinking.md.tmp.5612.a42ef8652cb1",
+    "Claude Ecosystem/Claude Platform/Extended Thinking.md.tmp.5612.4e8daa0a8b9b",
+    "Claude Ecosystem/Claude Platform/Extended Thinking.md.tmp.5612.65ec5c3955fc",
+    "Claude Ecosystem/Claude Platform/Extended Thinking.md.tmp.5612.0b94ffde1100",
+    "Claude Ecosystem/Claude Platform/Extended Thinking.md.tmp.5612.d47beef6ece7",
+    "Claude Ecosystem/Claude Platform/Extended Thinking.md.tmp.5612.5b33eb2e43dc",
+    "Claude Ecosystem/Claude Platform/Extended Thinking.md.tmp.5612.879f332d0af3",
+    "Claude Ecosystem/Claude Platform/Extended Thinking.md.tmp.5612.cf1218302f5f",
     "RAG/Retrieval/Hybrid Search/Multi-Index Retriever.md",
-    "RAG/Retrieval/Hybrid Search.md.tmp.8988.89169dc8cbd0",
+    "RAG/Retrieval/Hybrid Search.md",
     "RAG/Retrieval/Hybrid Search/Reciprocal Rank Fusion.md",
-    "RAG/Retrieval/Hybrid Search/Multi-Index Retriever.md.tmp.8988.c188b89131a9",
-    "RAG/Retrieval/Hybrid Search/Multi-Index Retriever.md.tmp.8988.dc8acad9ee29",
-    "RAG/Retrieval/Hybrid Search/Reciprocal Rank Fusion.md.tmp.8988.e316125b579b",
-    "RAG/Retrieval/Hybrid Search/Reciprocal Rank Fusion.md.tmp.8988.ac4b240555f0",
     "RAG/Retrieval.md",
-    "RAG/Retrieval/Hybrid Search.md.tmp.8988.9b68877a673d",
-    "RAG/Retrieval/Hybrid Search/Multi-Index Retriever.md.tmp.8988.da84fd766490",
-    "RAG/Retrieval/Hybrid Search/Reciprocal Rank Fusion.md.tmp.8988.b9116ba1525a",
-    "RAG/Retrieval/Hybrid Search",
     "RAG/Retrieval/BM25.md",
     "RAG/RAG Pipeline/RAG Implementation.md",
     "RAG/Retrieval/Semantic Search/Vector Database.md",
