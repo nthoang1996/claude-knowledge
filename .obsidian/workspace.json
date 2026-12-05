@@ -11,14 +11,10 @@
             "id": "f6a4c5728696f2c3",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Claude Ecosystem/Claude Platform/Extended Thinking.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Extended Thinking"
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
             }
           }
         ]
@@ -219,17 +215,21 @@
   },
   "active": "f6a4c5728696f2c3",
   "lastOpenFiles": [
-    "Claude Ecosystem/Claude Platform/Extended Thinking.md.tmp.5612.2c3770eb5869",
-    "Claude Ecosystem/Claude Platform/Extended Thinking.md.tmp.5612.bb26a27c5c55",
-    "Claude Ecosystem/Claude Platform/Extended Thinking.md.tmp.5612.9f36c95c7ccf",
-    "Claude Ecosystem/Claude Platform/Extended Thinking.md.tmp.5612.a42ef8652cb1",
-    "Claude Ecosystem/Claude Platform/Extended Thinking.md.tmp.5612.4e8daa0a8b9b",
-    "Claude Ecosystem/Claude Platform/Extended Thinking.md.tmp.5612.65ec5c3955fc",
-    "Claude Ecosystem/Claude Platform/Extended Thinking.md.tmp.5612.0b94ffde1100",
-    "Claude Ecosystem/Claude Platform/Extended Thinking.md.tmp.5612.d47beef6ece7",
-    "Claude Ecosystem/Claude Platform/Extended Thinking.md.tmp.5612.5b33eb2e43dc",
-    "Claude Ecosystem/Claude Platform/Extended Thinking.md.tmp.5612.879f332d0af3",
-    "Claude Ecosystem/Claude Platform/Extended Thinking.md.tmp.5612.cf1218302f5f",
+    "Claude Ecosystem/Claude Platform/Vision (Xử lý hình ảnh)/Fire Risk Assessment (Ví dụ thực hành).md",
+    "Claude Ecosystem/Claude Platform/Line Counter Agent (Ví dụ thực hành).md",
+    "Claude Ecosystem/Claude Platform/Vision (Xử lý hình ảnh)/Fire Risk Assessment (Ví dụ thực hành).md.tmp.8624.e31d3e8be48c",
+    "Claude Ecosystem/Claude Platform/Vision (Xử lý hình ảnh)/Visual Prompting.md.tmp.8624.8acd424b01c0",
+    "Claude Ecosystem/Claude Platform/Vision (Xử lý hình ảnh).md.tmp.8624.46da2b5a5e68",
+    "Claude Ecosystem/Claude Platform/Vision (Xử lý hình ảnh)/Visual Prompting.md",
+    "Claude Ecosystem/Claude Platform/Vision (Xử lý hình ảnh).md",
+    "Claude Ecosystem/Claude Platform/Vision (Xử lý hình ảnh).md.tmp.8624.a16b24dfd7d7",
+    "Claude Ecosystem/Claude Platform/Vision (Xử lý hình ảnh).md.tmp.8624.e423954f3b0e",
+    "Claude Ecosystem/Claude Platform/Vision (Xử lý hình ảnh)/Visual Prompting.md.tmp.8624.b5f3d3ac1415",
+    "Claude Ecosystem/Claude Platform/Vision (Xử lý hình ảnh)",
+    "Claude Ecosystem/Claude Platform/Vision (Xử lý hình ảnh).md.tmp.8624.6d7f59f0bd0a",
+    "Claude Ecosystem/Claude Platform/Vision (Xử lý hình ảnh).md.tmp.8624.efdc593be038",
+    "Claude Ecosystem/Claude Platform/Vision (Xử lý hình ảnh).md.tmp.8624.7e5a49446026",
+    "Claude Ecosystem/Claude Platform/Extended Thinking.md",
     "RAG/Retrieval/Hybrid Search/Multi-Index Retriever.md",
     "RAG/Retrieval/Hybrid Search.md",
     "RAG/Retrieval/Hybrid Search/Reciprocal Rank Fusion.md",
@@ -251,10 +251,6 @@
     "Chuyển dịch tư duy Chat sang Cowork.md",
     "RAG.md",
     "Claude Ecosystem/Claude Platform/Web Search Tool.md",
-    "Claude Ecosystem/Claude Platform/Built-in Tools (Server Tools).md",
-    "Claude Ecosystem/Claude Platform/Text Editor Tool.md",
-    "Claude Ecosystem/Bộ tiện ích tích hợp/Agent SDK.md",
-    "Claude Ecosystem/Claude Platform/Client Tools.md",
     "Untitled.canvas",
     "Untitled 1.canvas"
   ]
