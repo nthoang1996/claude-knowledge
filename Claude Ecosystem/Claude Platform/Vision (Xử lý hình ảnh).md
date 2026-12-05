@@ -94,5 +94,6 @@ add_user_message(messages, [
 
 - Thuộc nhóm: [[Claude Platform]]
 - Note con: [[Visual Prompting]], [[Fire Risk Assessment (Ví dụ thực hành)]]
+- Tài liệu PDF (cùng luồng, khác block `document`): [[PDF Support (Xử lý tệp PDF)]]
 - Cách định hướng tác vụ qua prompt: [[System Prompt]]
 - Ép kết quả phân tích (vd số liệu trích từ biểu đồ) về JSON: [[Structured Output (Ép đầu ra JSON thuần)]]
